@@ -1,6 +1,6 @@
 # Superstore Sales Analysis (Excel)
 
-![Dashboard](Screenshot%202026-12-20%20200008.png)
+![Dashboard](dashboard.png)
 
 **Tools:** Excel / WPS Spreadsheets (Pivot Tables, Charts, Slicers)
 **Dataset:** Sample Superstore (Kaggle), 9,994 orders, 2014-2017
